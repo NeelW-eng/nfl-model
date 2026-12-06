@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 14,
- "generated": "2026-12-06T01:33+00:00",
+ "generated": "2026-12-06T09:30+00:00",
  "has_odds": true,
  "top10": [
   {
@@ -7676,7 +7676,7 @@
    "stat": "Receiving Yards",
    "p": 0.5207,
    "n_books": 7,
-   "injury": "Questionable",
+   "injury": null,
    "started": false
   },
   {
@@ -20900,7 +20900,7 @@
    "player": "Jadarian Price",
    "pos": "RB",
    "status": "Out",
-   "source": "ESPN"
+   "source": "NFL injury report"
   },
   {
    "team": "SF",
