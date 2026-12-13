@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "generated": "2026-12-13T01:33+00:00",
+ "generated": "2026-12-13T15:04+00:00",
  "has_odds": true,
  "top10": [
   {
@@ -2185,11 +2185,11 @@
      "word": "Higher",
      "line": 15.5,
      "pick": "Emmett Johnson Higher 15.5 Receiving Yards",
-     "p": 0.5709,
-     "p_model": 0.6035,
-     "p_cons": 0.5501,
+     "p": 0.5704,
+     "p_model": 0.6018,
+     "p_cons": 0.5503,
      "n_books": 7,
-     "proj": 18.3,
+     "proj": 18.24,
      "injury": null,
      "injury_note": null,
      "signals": [
@@ -2201,7 +2201,7 @@
       {
        "k": "model",
        "ok": true,
-       "txt": "Projection 18.3 vs line 15.5 (60%)"
+       "txt": "Projection 18.2 vs line 15.5 (60%)"
       },
       {
        "k": "role",
@@ -2249,11 +2249,11 @@
      "word": "Higher",
      "line": 11.5,
      "pick": "Cyrus Allen Higher 11.5 Receiving Yards",
-     "p": 0.5694,
-     "p_model": 0.6109,
-     "p_cons": 0.5438,
+     "p": 0.5687,
+     "p_model": 0.6085,
+     "p_cons": 0.544,
      "n_books": 6,
-     "proj": 13.7,
+     "proj": 13.64,
      "injury": null,
      "injury_note": null,
      "signals": [
@@ -2265,7 +2265,7 @@
       {
        "k": "model",
        "ok": true,
-       "txt": "Projection 13.7 vs line 11.5 (61%)"
+       "txt": "Projection 13.6 vs line 11.5 (61%)"
       },
       {
        "k": "role",
@@ -4454,20 +4454,20 @@
      "team": "SF",
      "side": "cover",
      "line": -13.5,
-     "p": 0.5238,
-     "fair_odds": -110,
+     "p": 0.5207,
+     "fair_odds": -109,
      "pick": "SF -13.5",
      "n_books": 4,
      "signals": [
       {
        "k": "market",
        "ok": true,
-       "txt": "4 sportsbooks: fair line SF -13.5"
+       "txt": "4 sportsbooks: fair line SF -13.4"
       },
       {
        "k": "model",
        "ok": false,
-       "txt": "Stats model leans SF by -6.0 pts"
+       "txt": "Stats model leans SF by -5.9 pts"
       },
       {
        "k": "rest",
@@ -4534,8 +4534,8 @@
      "team": "SF",
      "side": "win",
      "line": null,
-     "p": 0.8819,
-     "fair_odds": -746,
+     "p": 0.8785,
+     "fair_odds": -723,
      "pick": "SF to win",
      "n_books": 4,
      "signals": [
@@ -4652,8 +4652,8 @@
      "team": "SEA",
      "side": "win",
      "line": null,
-     "p": 0.7734,
-     "fair_odds": -341,
+     "p": 0.7709,
+     "fair_odds": -337,
      "pick": "SEA to win",
      "n_books": 4,
      "signals": [
@@ -5006,7 +5006,7 @@
      "team": "PIT",
      "side": "win",
      "line": null,
-     "p": 0.5762,
+     "p": 0.5756,
      "fair_odds": -136,
      "pick": "PIT to win",
      "n_books": 4,
@@ -6119,7 +6119,7 @@
       {
        "k": "model",
        "ok": false,
-       "txt": "Stats model leans MIN by -2.3 pts"
+       "txt": "Stats model leans MIN by -2.4 pts"
       },
       {
        "k": "rest",
@@ -6146,7 +6146,7 @@
      "team": null,
      "side": "Over",
      "line": 45.5,
-     "p": 0.5164,
+     "p": 0.5165,
      "fair_odds": -107,
      "pick": "Over 45.5",
      "n_books": 4,
@@ -6199,7 +6199,7 @@
       {
        "k": "model",
        "ok": true,
-       "txt": "Stats model margin MIN +0.2"
+       "txt": "Stats model margin MIN +0.1"
       }
      ],
      "support": 2,
@@ -6264,7 +6264,7 @@
      "team": null,
      "side": "Over",
      "line": 41.5,
-     "p": 0.5248,
+     "p": 0.5249,
      "fair_odds": -110,
      "pick": "Over 41.5",
      "n_books": 4,
@@ -6601,7 +6601,7 @@
    "pick": "Emmett Johnson Higher 15.5 Receiving Yards",
    "game": "KC @ CIN",
    "stat": "Receiving Yards",
-   "p": 0.5709,
+   "p": 0.5704,
    "n_books": 7,
    "injury": null,
    "started": false
@@ -6610,7 +6610,7 @@
    "pick": "Cyrus Allen Higher 11.5 Receiving Yards",
    "game": "KC @ CIN",
    "stat": "Receiving Yards",
-   "p": 0.5694,
+   "p": 0.5687,
    "n_books": 6,
    "injury": null,
    "started": false
@@ -6619,7 +6619,7 @@
    "pick": "Kenneth Walker III Higher 16.5 Receiving Yards",
    "game": "KC @ CIN",
    "stat": "Receiving Yards",
-   "p": 0.569,
+   "p": 0.5686,
    "n_books": 7,
    "injury": null,
    "started": false
@@ -7024,7 +7024,7 @@
    "pick": "Noah Gray Higher 15.5 Receiving Yards",
    "game": "KC @ CIN",
    "stat": "Receiving Yards",
-   "p": 0.551,
+   "p": 0.5509,
    "n_books": 6,
    "injury": null,
    "started": false
@@ -7174,6 +7174,15 @@
    "started": false
   },
   {
+   "pick": "Patrick Mahomes Lower 263.5 Pass Yards",
+   "game": "KC @ CIN",
+   "stat": "Pass Yards",
+   "p": 0.5479,
+   "n_books": 7,
+   "injury": null,
+   "started": false
+  },
+  {
    "pick": "Harold Fannin Jr. Higher 40.5 Receiving Yards",
    "game": "ATL @ CLE",
    "stat": "Receiving Yards",
@@ -7240,15 +7249,6 @@
    "pick": "Treylon Burks Higher 33.5 Receiving Yards",
    "game": "HOU @ WAS",
    "stat": "Receiving Yards",
-   "p": 0.5472,
-   "n_books": 7,
-   "injury": null,
-   "started": false
-  },
-  {
-   "pick": "Patrick Mahomes Lower 263.5 Pass Yards",
-   "game": "KC @ CIN",
-   "stat": "Pass Yards",
    "p": 0.5472,
    "n_books": 7,
    "injury": null,
@@ -7615,15 +7615,6 @@
    "started": false
   },
   {
-   "pick": "Xavier Worthy Higher 20.5 Receiving Yards",
-   "game": "KC @ CIN",
-   "stat": "Receiving Yards",
-   "p": 0.5394,
-   "n_books": 7,
-   "injury": null,
-   "started": false
-  },
-  {
    "pick": "Emanuel Wilson Higher 24.5 Rush Yards",
    "game": "NYG @ SEA",
    "stat": "Rush Yards",
@@ -7644,6 +7635,15 @@
   {
    "pick": "Derrick Henry Higher 10.5 Receiving Yards",
    "game": "TB @ BAL",
+   "stat": "Receiving Yards",
+   "p": 0.5393,
+   "n_books": 7,
+   "injury": null,
+   "started": false
+  },
+  {
+   "pick": "Xavier Worthy Higher 20.5 Receiving Yards",
+   "game": "KC @ CIN",
    "stat": "Receiving Yards",
    "p": 0.5393,
    "n_books": 7,
@@ -7759,20 +7759,20 @@
    "started": false
   },
   {
-   "pick": "Rashee Rice Higher 44.5 Receiving Yards",
-   "game": "KC @ CIN",
-   "stat": "Receiving Yards",
-   "p": 0.537,
-   "n_books": 7,
-   "injury": null,
-   "started": false
-  },
-  {
    "pick": "Jameson Williams Lower 60.5 Receiving Yards",
    "game": "TEN @ DET",
    "stat": "Receiving Yards",
    "p": 0.5369,
    "n_books": 6,
+   "injury": null,
+   "started": false
+  },
+  {
+   "pick": "Rashee Rice Higher 44.5 Receiving Yards",
+   "game": "KC @ CIN",
+   "stat": "Receiving Yards",
+   "p": 0.5368,
+   "n_books": 7,
    "injury": null,
    "started": false
   },
@@ -8137,15 +8137,6 @@
    "started": false
   },
   {
-   "pick": "Travis Kelce Higher 47.5 Receiving Yards",
-   "game": "KC @ CIN",
-   "stat": "Receiving Yards",
-   "p": 0.5283,
-   "n_books": 7,
-   "injury": null,
-   "started": false
-  },
-  {
    "pick": "Jaylen Wright Lower 7.5 Receiving Yards",
    "game": "CHI @ MIA",
    "stat": "Receiving Yards",
@@ -8175,6 +8166,15 @@
   {
    "pick": "Matthew Golden Higher 70.5 Receiving Yards",
    "game": "BUF @ GB",
+   "stat": "Receiving Yards",
+   "p": 0.528,
+   "n_books": 7,
+   "injury": null,
+   "started": false
+  },
+  {
+   "pick": "Travis Kelce Higher 47.5 Receiving Yards",
+   "game": "KC @ CIN",
    "stat": "Receiving Yards",
    "p": 0.528,
    "n_books": 7,
@@ -8599,7 +8599,7 @@
    "pick": "Josh Downs Lower 48.5 Receiving Yards",
    "game": "KC @ CIN",
    "stat": "Receiving Yards",
-   "p": 0.5168,
+   "p": 0.5171,
    "n_books": 7,
    "injury": null,
    "started": false
@@ -9119,9 +9119,9 @@
   }
  ],
  "breakeven": 0.54,
- "odds_pulled": "2026-12-13T01:32:58.218637+00:00",
+ "odds_pulled": "2026-12-13T15:04:05.193153+00:00",
  "props_pulled": "2026-12-13T01:32:58.218637+00:00",
- "credits_left": 366,
+ "credits_left": 363,
  "lines_priced": 310,
  "high_prob": [
   {
@@ -9155,7 +9155,7 @@
   },
   {
    "market": "Moneyline",
-   "fair_odds": -746,
+   "fair_odds": -723,
    "team": "SF",
    "game": "SF @ LAC",
    "game_id": "790af233087803c297861901ffa271d7",
@@ -9164,7 +9164,7 @@
    "side": "win",
    "line": null,
    "pick": "SF to win",
-   "p": 0.8819,
+   "p": 0.8785,
    "n_books": 4,
    "signals": [
     {
@@ -9213,7 +9213,7 @@
   },
   {
    "market": "Moneyline",
-   "fair_odds": -341,
+   "fair_odds": -337,
    "team": "SEA",
    "game": "SEA @ PHI",
    "game_id": "171aba127aaad3dcbe32a02fc194eb32",
@@ -9222,7 +9222,7 @@
    "side": "win",
    "line": null,
    "pick": "SEA to win",
-   "p": 0.7734,
+   "p": 0.7709,
    "n_books": 4,
    "signals": [
     {
@@ -13581,7 +13581,7 @@
     "week": 15,
     "pick": "Over 41.5",
     "game": "NE @ KC",
-    "p": 0.5248,
+    "p": 0.5249,
     "top10": false,
     "result": null,
     "actual": null
@@ -13608,7 +13608,7 @@
     "week": 15,
     "pick": "Over 45.5",
     "game": "DET @ MIN",
-    "p": 0.5164,
+    "p": 0.5165,
     "top10": false,
     "result": null,
     "actual": null
@@ -13869,7 +13869,7 @@
     "week": 15,
     "pick": "PIT to win",
     "game": "BAL @ PIT",
-    "p": 0.5762,
+    "p": 0.5756,
     "top10": false,
     "result": null,
     "actual": null
@@ -13950,7 +13950,7 @@
     "week": 15,
     "pick": "SEA to win",
     "game": "SEA @ PHI",
-    "p": 0.7734,
+    "p": 0.7709,
     "top10": false,
     "result": null,
     "actual": null
@@ -13977,7 +13977,7 @@
     "week": 15,
     "pick": "SF to win",
     "game": "SF @ LAC",
-    "p": 0.8819,
+    "p": 0.8785,
     "top10": false,
     "result": null,
     "actual": null
@@ -13995,7 +13995,7 @@
     "week": 15,
     "pick": "SF -13.5",
     "game": "SF @ LAC",
-    "p": 0.5238,
+    "p": 0.5207,
     "top10": false,
     "result": null,
     "actual": null
@@ -14274,7 +14274,7 @@
     "week": 15,
     "pick": "Cyrus Allen Higher 11.5 Receiving Yards",
     "game": "KC @ CIN",
-    "p": 0.5694,
+    "p": 0.5687,
     "top10": false,
     "result": null,
     "actual": null
@@ -14283,7 +14283,7 @@
     "week": 15,
     "pick": "Emmett Johnson Higher 15.5 Receiving Yards",
     "game": "KC @ CIN",
-    "p": 0.5709,
+    "p": 0.5704,
     "top10": false,
     "result": null,
     "actual": null
@@ -22843,7 +22843,7 @@
    "player": "Parker Washington",
    "pos": "WR",
    "status": "Out",
-   "source": "ESPN"
+   "source": "NFL injury report"
   },
   {
    "team": "KC",
@@ -23181,7 +23181,7 @@
    "game": "DET @ MIN",
    "kickoff": "2026-12-20 20:20",
    "market_home_spread": -2.5,
-   "model_home_spread": -0.2,
+   "model_home_spread": -0.1,
    "market_total": 45.5,
    "model_total": 46.1,
    "home_win_p": 0.577
@@ -23272,12 +23272,12 @@
     "team": "MIN",
     "opp": "DET",
     "pos": "QB",
-    "proj": 266.5,
+    "proj": 266.6,
     "matchup": 1.08,
     "injury": null,
     "boost": 1.0,
     "lo": 194.0,
-    "hi": 317.5
+    "hi": 317.6
    },
    {
     "player": "Caleb Williams",
@@ -23392,12 +23392,12 @@
     "team": "KC",
     "opp": "NE",
     "pos": "QB",
-    "proj": 243.4,
+    "proj": 242.6,
     "matchup": 1.02,
     "injury": null,
     "boost": 1.0,
-    "lo": 177.2,
-    "hi": 290.0
+    "lo": 176.6,
+    "hi": 289.1
    },
    {
     "player": "Josh Allen",
