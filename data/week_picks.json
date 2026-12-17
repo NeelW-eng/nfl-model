@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "generated": "2026-12-17T13:41+00:00",
+ "generated": "2026-12-17T18:06+00:00",
  "has_odds": true,
  "top10": [
   {
@@ -1957,7 +1957,7 @@
       {
        "k": "script",
        "ok": false,
-       "txt": "LAC implied team total 20.0"
+       "txt": "LAC implied team total 20.2"
       },
       {
        "k": "ngs",
@@ -2026,7 +2026,7 @@
       {
        "k": "script",
        "ok": false,
-       "txt": "LAC underdog by 10.5"
+       "txt": "LAC underdog by 10"
       },
       {
        "k": "ngs",
@@ -2095,7 +2095,7 @@
       {
        "k": "script",
        "ok": false,
-       "txt": "LAC underdog by 10.5"
+       "txt": "LAC underdog by 10"
       }
      ],
      "support": 3,
@@ -2154,7 +2154,7 @@
       {
        "k": "script",
        "ok": false,
-       "txt": "LAC implied team total 20.0"
+       "txt": "LAC implied team total 20.2"
       },
       {
        "k": "ngs",
@@ -4175,10 +4175,10 @@
    "started": false
   },
   {
-   "pick": "Brock Purdy Lower 264.5 Pass Yards",
+   "pick": "Quentin Johnston Higher 46.5 Receiving Yards",
    "game": "SF @ LAC",
-   "stat": "Pass Yards",
-   "p": 0.5094,
+   "stat": "Receiving Yards",
+   "p": 0.5119,
    "n_books": 7,
    "injury": null,
    "started": false
@@ -4193,19 +4193,19 @@
    "started": false
   },
   {
-   "pick": "Christian McCaffrey Lower 35.5 Receiving Yards",
+   "pick": "Brock Purdy Lower 264.5 Pass Yards",
    "game": "SF @ LAC",
-   "stat": "Receiving Yards",
-   "p": 0.5075,
+   "stat": "Pass Yards",
+   "p": 0.5083,
    "n_books": 7,
    "injury": null,
    "started": false
   },
   {
-   "pick": "Quentin Johnston Higher 46.5 Receiving Yards",
+   "pick": "Christian McCaffrey Lower 35.5 Receiving Yards",
    "game": "SF @ LAC",
    "stat": "Receiving Yards",
-   "p": 0.503,
+   "p": 0.5075,
    "n_books": 7,
    "injury": null,
    "started": false
@@ -18286,11 +18286,11 @@
   {
    "game": "SF @ LAC",
    "kickoff": "2026-12-17 20:15",
-   "market_home_spread": 10.5,
+   "market_home_spread": 10.0,
    "model_home_spread": 6.6,
    "market_total": 50.5,
    "model_total": 48.1,
-   "home_win_p": 0.2
+   "home_win_p": 0.211
   },
   {
    "game": "CHI @ BUF",
@@ -18483,12 +18483,12 @@
     "team": "SF",
     "opp": "LAC",
     "pos": "QB",
-    "proj": 267.9,
+    "proj": 268.5,
     "matchup": 0.99,
     "injury": null,
     "boost": 1.0,
-    "lo": 195.0,
-    "hi": 319.2
+    "lo": 195.4,
+    "hi": 319.9
    },
    {
     "player": "Matthew Stafford",
@@ -18617,7 +18617,7 @@
     "team": "SF",
     "opp": "LAC",
     "pos": "QB",
-    "proj": 2.4,
+    "proj": 2.38,
     "matchup": 0.99,
     "injury": null,
     "boost": 1.0
@@ -19296,11 +19296,11 @@
     "team": "SF",
     "opp": "LAC",
     "pos": "RB",
-    "proj": 1.11,
+    "proj": 1.1,
     "matchup": 1.15,
     "injury": null,
     "boost": 1.0,
-    "p_td": 0.671
+    "p_td": 0.667
    },
    {
     "player": "Javonte Williams",
