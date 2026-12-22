@@ -1073,7 +1073,7 @@ season,week,logged,kickoff,game_id,game,player,player_id,team,opp,pos,stat,stat_
 2026,16,2026-12-20T07:08:06.232384+00:00,2026-12-26T01:15:00Z,f1af9705dbd2bbe4f1555f080ad06ba2,LA @ SEA,,,LA,,,Spread,Spread,cover,,5.5,LA +5.5,0.5059,4,1,4,False,,False,,,Spread,SEA,LA,-102.0,True,False
 2026,16,2026-12-20T07:08:06.232384+00:00,2026-12-26T01:15:00Z,f1af9705dbd2bbe4f1555f080ad06ba2,LA @ SEA,,,,,,Total,Total,Over,,40.5,Over 40.5,0.538,4,2,4,False,,False,,,Total,SEA,LA,-116.0,True,False
 2026,16,2026-12-20T07:08:06.232384+00:00,2026-12-26T01:15:00Z,f1af9705dbd2bbe4f1555f080ad06ba2,LA @ SEA,,,SEA,,,Moneyline,Moneyline,win,,,SEA to win,0.6689,4,2,2,False,,False,,,Moneyline,SEA,LA,-202.0,True,True
-2026,16,2026-12-20T07:08:06.232384+00:00,2026-12-26T21:30:00Z,ca8982dccb6c3ae01525800317287f02,CIN @ IND,,,CIN,,,Spread,Spread,cover,,-7.5,CIN -7.5,0.5088,5,1,4,False,,False,,,Spread,IND,CIN,-104.0,True,False
+2026,16,2026-12-20T07:08:06.232384+00:00,2026-12-26T21:30:00Z,ca8982dccb6c3ae01525800317287f02,CIN @ IND,,,CIN,,,Spread,Spread,cover,,-7.5,CIN -7.5,0.5088,5,2,4,False,,False,,,Spread,IND,CIN,-104.0,True,False
 2026,16,2026-12-20T07:08:06.232384+00:00,2026-12-26T21:30:00Z,ca8982dccb6c3ae01525800317287f02,CIN @ IND,,,,,,Total,Total,Over,,51.5,Over 51.5,0.5131,5,1,4,False,,False,,,Total,IND,CIN,-105.0,True,False
 2026,16,2026-12-20T07:08:06.232384+00:00,2026-12-26T21:30:00Z,ca8982dccb6c3ae01525800317287f02,CIN @ IND,,,CIN,,,Moneyline,Moneyline,win,,,CIN to win,0.7982,5,2,2,False,,False,,,Moneyline,IND,CIN,-396.0,True,True
 2026,16,2026-12-20T07:08:06.232384+00:00,2026-12-27T01:00:00Z,cf5cefa5556bcd0156bd394171ef6c8e,WAS @ MIN,,,MIN,,,Spread,Spread,cover,,-6.5,MIN -6.5,0.5144,5,1,4,False,,False,,,Spread,MIN,WAS,-106.0,True,False
