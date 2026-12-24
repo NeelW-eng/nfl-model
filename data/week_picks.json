@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "generated": "2026-12-24T13:41+00:00",
+ "generated": "2026-12-24T19:17+00:00",
  "has_odds": true,
  "top10": [
   {
@@ -1840,7 +1840,7 @@
       {
        "k": "script",
        "ok": false,
-       "txt": "PHI implied team total 14.2"
+       "txt": "PHI implied team total 14.5"
       },
       {
        "k": "injury",
@@ -1904,7 +1904,7 @@
       {
        "k": "script",
        "ok": false,
-       "txt": "PHI implied team total 14.2"
+       "txt": "PHI implied team total 14.5"
       },
       {
        "k": "ngs",
@@ -1978,7 +1978,7 @@
       {
        "k": "script",
        "ok": false,
-       "txt": "HOU implied team total 21.2"
+       "txt": "HOU implied team total 21.0"
       },
       {
        "k": "ngs",
@@ -2047,7 +2047,7 @@
       {
        "k": "script",
        "ok": true,
-       "txt": "HOU favored by 7"
+       "txt": "HOU favored by 6.5"
       },
       {
        "k": "ngs",
@@ -4050,19 +4050,19 @@
    "started": false
   },
   {
-   "pick": "Eli Stowers Higher 10.5 Receiving Yards",
+   "pick": "Xavier Hutchinson Higher 30.5 Receiving Yards",
    "game": "HOU @ PHI",
    "stat": "Receiving Yards",
-   "p": 0.5444,
+   "p": 0.5437,
    "n_books": 7,
    "injury": null,
    "started": false
   },
   {
-   "pick": "Xavier Hutchinson Higher 30.5 Receiving Yards",
+   "pick": "Eli Stowers Higher 10.5 Receiving Yards",
    "game": "HOU @ PHI",
    "stat": "Receiving Yards",
-   "p": 0.5437,
+   "p": 0.5436,
    "n_books": 7,
    "injury": null,
    "started": false
@@ -19414,13 +19414,6 @@
   },
   {
    "team": "LAC",
-   "player": "Marquez Valdes-Scantling",
-   "pos": "WR",
-   "status": "Released",
-   "source": "NFL roster"
-  },
-  {
-   "team": "LAC",
    "player": "Theo Wease Jr.",
    "pos": "WR",
    "status": "Practice squad",
@@ -19619,7 +19612,7 @@
    "team": "WAS",
    "player": "Treylon Burks",
    "pos": "WR",
-   "status": "Doubtful",
+   "status": "Out",
    "source": "ESPN"
   }
  ],
@@ -19631,11 +19624,11 @@
   {
    "game": "HOU @ PHI",
    "kickoff": "2026-12-24 20:15",
-   "market_home_spread": 7.0,
+   "market_home_spread": 6.5,
    "model_home_spread": 1.9,
    "market_total": 35.5,
    "model_total": 44.0,
-   "home_win_p": 0.291
+   "home_win_p": 0.305
   },
   {
    "game": "BUF @ DEN",
@@ -19660,7 +19653,7 @@
    "kickoff": "2026-12-25 20:15",
    "market_home_spread": -3.5,
    "model_home_spread": -4.5,
-   "market_total": 40.5,
+   "market_total": 38.5,
    "model_total": 44.2,
    "home_win_p": 0.614
   },
@@ -19723,7 +19716,7 @@
    "kickoff": "2026-12-27 13:00",
    "market_home_spread": 4.5,
    "model_home_spread": 0.4,
-   "market_total": 41.5,
+   "market_total": 42.5,
    "model_total": 43.0,
    "home_win_p": 0.363
   },
@@ -20018,6 +20011,16 @@
     "boost": 1.0
    },
    {
+    "player": "Sam Darnold",
+    "team": "SEA",
+    "opp": "LA",
+    "pos": "QB",
+    "proj": 1.84,
+    "matchup": 0.95,
+    "injury": null,
+    "boost": 1.0
+   },
+   {
     "player": "Cam Ward",
     "team": "TEN",
     "opp": "LV",
@@ -20033,16 +20036,6 @@
     "opp": "NYG",
     "pos": "QB",
     "proj": 1.79,
-    "matchup": 0.95,
-    "injury": null,
-    "boost": 1.0
-   },
-   {
-    "player": "Sam Darnold",
-    "team": "SEA",
-    "opp": "LA",
-    "pos": "QB",
-    "proj": 1.77,
     "matchup": 0.95,
     "injury": null,
     "boost": 1.0
@@ -20296,12 +20289,12 @@
     "team": "SEA",
     "opp": "LA",
     "pos": "WR",
-    "proj": 93.6,
+    "proj": 93.3,
     "matchup": 0.92,
     "injury": null,
     "boost": 1.09,
-    "lo": 50.8,
-    "hi": 155.5
+    "lo": 50.6,
+    "hi": 155.0
    },
    {
     "player": "CeeDee Lamb",
@@ -20358,7 +20351,7 @@
     "pos": "WR",
     "proj": 79.4,
     "matchup": 1.18,
-    "injury": "Questionable",
+    "injury": null,
     "boost": 1.25,
     "lo": 43.1,
     "hi": 131.9
@@ -20570,7 +20563,7 @@
     "pos": "WR",
     "proj": 6.1,
     "matchup": 1.02,
-    "injury": "Questionable",
+    "injury": null,
     "boost": 1.25
    },
    {
@@ -20720,7 +20713,7 @@
     "pos": "RB",
     "proj": 0.75,
     "matchup": 0.91,
-    "injury": "Questionable",
+    "injury": null,
     "boost": 1.0,
     "p_td": 0.643
    },
