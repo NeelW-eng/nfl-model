@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 17,
- "generated": "2026-12-29T13:41+00:00",
+ "generated": "2026-12-29T19:59+00:00",
  "has_odds": true,
  "top10": [
   {
@@ -3374,7 +3374,7 @@
    "pick": "Brock Wright Higher 3.5 Receiving Yards",
    "game": "NYG @ DET",
    "stat": "Receiving Yards",
-   "p": 0.6269,
+   "p": 0.6279,
    "n_books": 0,
    "injury": null,
    "started": true
@@ -3398,6 +3398,15 @@
    "started": true
   },
   {
+   "pick": "Elijah Higgins Higher 5.5 Receiving Yards",
+   "game": "ARI @ NO",
+   "stat": "Receiving Yards",
+   "p": 0.6241,
+   "n_books": 0,
+   "injury": null,
+   "started": true
+  },
+  {
    "pick": "Oronde Gadsden II Higher 6.5 Receiving Yards",
    "game": "LAC @ MIA",
    "stat": "Receiving Yards",
@@ -3411,15 +3420,6 @@
    "game": "LAC @ MIA",
    "stat": "Receiving Yards",
    "p": 0.6168,
-   "n_books": 0,
-   "injury": null,
-   "started": true
-  },
-  {
-   "pick": "Elijah Higgins Higher 5.5 Receiving Yards",
-   "game": "ARI @ NO",
-   "stat": "Receiving Yards",
-   "p": 0.6146,
    "n_books": 0,
    "injury": null,
    "started": true
@@ -3466,6 +3466,15 @@
    "stat": "Rush Yards",
    "p": 0.5839,
    "n_books": 6,
+   "injury": null,
+   "started": true
+  },
+  {
+   "pick": "Sam LaPorta Lower 47.5 Receiving Yards",
+   "game": "NYG @ DET",
+   "stat": "Receiving Yards",
+   "p": 0.5821,
+   "n_books": 0,
    "injury": null,
    "started": true
   },
@@ -3587,15 +3596,6 @@
    "started": true
   },
   {
-   "pick": "Sam LaPorta Lower 47.5 Receiving Yards",
-   "game": "NYG @ DET",
-   "stat": "Receiving Yards",
-   "p": 0.559,
-   "n_books": 0,
-   "injury": null,
-   "started": true
-  },
-  {
    "pick": "Zachariah Branch Lower 35.5 Receiving Yards",
    "game": "TB @ ATL",
    "stat": "Receiving Yards",
@@ -3628,15 +3628,6 @@
    "stat": "Receiving Yards",
    "p": 0.5578,
    "n_books": 7,
-   "injury": null,
-   "started": true
-  },
-  {
-   "pick": "Daniel Jones Higher 8.5 Rush Yards",
-   "game": "TB @ ATL",
-   "stat": "Rush Yards",
-   "p": 0.5574,
-   "n_books": 6,
    "injury": null,
    "started": true
   },
@@ -3704,6 +3695,15 @@
    "started": true
   },
   {
+   "pick": "Reggie Virgil Higher 30.5 Receiving Yards",
+   "game": "ARI @ NO",
+   "stat": "Receiving Yards",
+   "p": 0.552,
+   "n_books": 7,
+   "injury": null,
+   "started": true
+  },
+  {
    "pick": "Will Howard Lower 176.5 Pass Yards",
    "game": "CAR @ PIT",
    "stat": "Pass Yards",
@@ -3731,15 +3731,6 @@
    "started": true
   },
   {
-   "pick": "Reggie Virgil Higher 30.5 Receiving Yards",
-   "game": "ARI @ NO",
-   "stat": "Receiving Yards",
-   "p": 0.5519,
-   "n_books": 7,
-   "injury": null,
-   "started": true
-  },
-  {
    "pick": "Omarion Hampton Lower 72.5 Rush Yards",
    "game": "LAC @ MIA",
    "stat": "Rush Yards",
@@ -3761,7 +3752,7 @@
    "pick": "Trevor Lawrence Lower 252.5 Pass Yards",
    "game": "JAX @ DAL",
    "stat": "Pass Yards",
-   "p": 0.5516,
+   "p": 0.5515,
    "n_books": 7,
    "injury": null,
    "started": true
@@ -3848,17 +3839,26 @@
    "started": true
   },
   {
-   "pick": "Demarcus Robinson Higher 19.5 Receiving Yards",
-   "game": "SF @ KC",
+   "pick": "Javonte Williams Higher 12.5 Receiving Yards",
+   "game": "JAX @ DAL",
    "stat": "Receiving Yards",
-   "p": 0.5479,
+   "p": 0.5487,
    "n_books": 7,
    "injury": null,
    "started": true
   },
   {
-   "pick": "Javonte Williams Higher 12.5 Receiving Yards",
-   "game": "JAX @ DAL",
+   "pick": "Amon-Ra St. Brown Lower 6.5 Receptions",
+   "game": "NYG @ DET",
+   "stat": "Receptions",
+   "p": 0.5486,
+   "n_books": 5,
+   "injury": "Questionable",
+   "started": true
+  },
+  {
+   "pick": "Demarcus Robinson Higher 19.5 Receiving Yards",
+   "game": "SF @ KC",
    "stat": "Receiving Yards",
    "p": 0.5479,
    "n_books": 7,
@@ -3880,6 +3880,15 @@
    "stat": "Receiving Yards",
    "p": 0.5476,
    "n_books": 6,
+   "injury": null,
+   "started": true
+  },
+  {
+   "pick": "Harrison Wallace III Higher 50.5 Receiving Yards",
+   "game": "ARI @ NO",
+   "stat": "Receiving Yards",
+   "p": 0.5474,
+   "n_books": 7,
    "injury": null,
    "started": true
   },
@@ -3917,15 +3926,6 @@
    "p": 0.5456,
    "n_books": 7,
    "injury": null,
-   "started": true
-  },
-  {
-   "pick": "Amon-Ra St. Brown Lower 6.5 Receptions",
-   "game": "NYG @ DET",
-   "stat": "Receptions",
-   "p": 0.5452,
-   "n_books": 5,
-   "injury": "Questionable",
    "started": true
   },
   {
@@ -3992,12 +3992,12 @@
    "started": true
   },
   {
-   "pick": "Harrison Wallace III Higher 50.5 Receiving Yards",
-   "game": "ARI @ NO",
+   "pick": "Jahmyr Gibbs Lower 35.5 Receiving Yards",
+   "game": "NYG @ DET",
    "stat": "Receiving Yards",
-   "p": 0.5426,
-   "n_books": 7,
-   "injury": null,
+   "p": 0.543,
+   "n_books": 6,
+   "injury": "Questionable",
    "started": true
   },
   {
@@ -4006,7 +4006,7 @@
    "stat": "Receiving Yards",
    "p": 0.5426,
    "n_books": 6,
-   "injury": null,
+   "injury": "Questionable",
    "started": true
   },
   {
@@ -4154,15 +4154,6 @@
    "started": true
   },
   {
-   "pick": "Jahmyr Gibbs Lower 35.5 Receiving Yards",
-   "game": "NYG @ DET",
-   "stat": "Receiving Yards",
-   "p": 0.5381,
-   "n_books": 6,
-   "injury": "Questionable",
-   "started": true
-  },
-  {
    "pick": "Jeremiyah Love Higher 27.5 Rush Yards",
    "game": "ARI @ NO",
    "stat": "Rush Yards",
@@ -4280,15 +4271,6 @@
    "started": true
   },
   {
-   "pick": "Jared Goff Lower 257.5 Pass Yards",
-   "game": "NYG @ DET",
-   "stat": "Pass Yards",
-   "p": 0.5349,
-   "n_books": 7,
-   "injury": null,
-   "started": true
-  },
-  {
    "pick": "Ja'Kobi Lane Higher 39.5 Receiving Yards",
    "game": "CLE @ BAL",
    "stat": "Receiving Yards",
@@ -4352,21 +4334,21 @@
    "started": true
   },
   {
+   "pick": "Jared Goff Lower 257.5 Pass Yards",
+   "game": "NYG @ DET",
+   "stat": "Pass Yards",
+   "p": 0.5341,
+   "n_books": 7,
+   "injury": null,
+   "started": true
+  },
+  {
    "pick": "Isaiah Likely Higher 52.5 Receiving Yards",
    "game": "NYG @ DET",
    "stat": "Receiving Yards",
    "p": 0.534,
    "n_books": 7,
    "injury": null,
-   "started": true
-  },
-  {
-   "pick": "J.J. McCarthy Lower 223.5 Pass Yards",
-   "game": "NYG @ DET",
-   "stat": "Pass Yards",
-   "p": 0.534,
-   "n_books": 7,
-   "injury": "Questionable",
    "started": true
   },
   {
@@ -4382,7 +4364,7 @@
    "pick": "Justin Herbert Lower 221.5 Pass Yards",
    "game": "LAC @ MIA",
    "stat": "Pass Yards",
-   "p": 0.5333,
+   "p": 0.5337,
    "n_books": 7,
    "injury": null,
    "started": true
@@ -4550,11 +4532,29 @@
    "started": true
   },
   {
+   "pick": "Jameson Williams Lower 4.5 Receptions",
+   "game": "NYG @ DET",
+   "stat": "Receptions",
+   "p": 0.5288,
+   "n_books": 0,
+   "injury": null,
+   "started": true
+  },
+  {
    "pick": "Emmett Johnson Higher 10.5 Rush Yards",
    "game": "SF @ KC",
    "stat": "Rush Yards",
    "p": 0.5287,
    "n_books": 6,
+   "injury": null,
+   "started": true
+  },
+  {
+   "pick": "Simi Fehoko Higher 18.5 Receiving Yards",
+   "game": "ARI @ NO",
+   "stat": "Receiving Yards",
+   "p": 0.5284,
+   "n_books": 7,
    "injury": null,
    "started": true
   },
@@ -4658,15 +4658,6 @@
    "started": true
   },
   {
-   "pick": "Jameson Williams Lower 4.5 Receptions",
-   "game": "NYG @ DET",
-   "stat": "Receptions",
-   "p": 0.5221,
-   "n_books": 0,
-   "injury": null,
-   "started": true
-  },
-  {
    "pick": "Jordyn Tyson Higher 37.5 Receiving Yards",
    "game": "ARI @ NO",
    "stat": "Receiving Yards",
@@ -4712,15 +4703,6 @@
    "started": true
   },
   {
-   "pick": "Jameson Williams Lower 66.5 Receiving Yards",
-   "game": "NYG @ DET",
-   "stat": "Receiving Yards",
-   "p": 0.52,
-   "n_books": 0,
-   "injury": null,
-   "started": true
-  },
-  {
    "pick": "Josh Cameron Higher 1.5 Receptions",
    "game": "JAX @ DAL",
    "stat": "Receptions",
@@ -4730,21 +4712,21 @@
    "started": true
   },
   {
-   "pick": "Simi Fehoko Higher 18.5 Receiving Yards",
-   "game": "ARI @ NO",
-   "stat": "Receiving Yards",
-   "p": 0.5196,
-   "n_books": 7,
-   "injury": null,
-   "started": true
-  },
-  {
    "pick": "Rhamondre Stevenson Higher 19.5 Receiving Yards",
    "game": "NE @ NYJ",
    "stat": "Receiving Yards",
    "p": 0.519,
    "n_books": 6,
    "injury": "Questionable",
+   "started": true
+  },
+  {
+   "pick": "Jared Goff Higher 2.5 Rush Yards",
+   "game": "NYG @ DET",
+   "stat": "Rush Yards",
+   "p": 0.5183,
+   "n_books": 6,
+   "injury": null,
    "started": true
   },
   {
@@ -4775,11 +4757,11 @@
    "started": true
   },
   {
-   "pick": "Jared Goff Higher 2.5 Rush Yards",
-   "game": "NYG @ DET",
-   "stat": "Rush Yards",
-   "p": 0.5164,
-   "n_books": 6,
+   "pick": "Trey McBride Higher 61.5 Receiving Yards",
+   "game": "ARI @ NO",
+   "stat": "Receiving Yards",
+   "p": 0.517,
+   "n_books": 7,
    "injury": null,
    "started": true
   },
@@ -4811,12 +4793,12 @@
    "started": true
   },
   {
-   "pick": "Amon-Ra St. Brown Lower 74.5 Receiving Yards",
+   "pick": "Jameson Williams Lower 66.5 Receiving Yards",
    "game": "NYG @ DET",
    "stat": "Receiving Yards",
    "p": 0.5153,
-   "n_books": 6,
-   "injury": "Questionable",
+   "n_books": 0,
+   "injury": null,
    "started": true
   },
   {
@@ -4838,15 +4820,6 @@
    "started": true
   },
   {
-   "pick": "Kaelon Black Higher 27.5 Rush Yards",
-   "game": "SF @ KC",
-   "stat": "Rush Yards",
-   "p": 0.515,
-   "n_books": 7,
-   "injury": null,
-   "started": true
-  },
-  {
    "pick": "Devaughn Vele Higher 26.5 Receiving Yards",
    "game": "ARI @ NO",
    "stat": "Receiving Yards",
@@ -4859,7 +4832,16 @@
    "pick": "Ryan Flournoy Higher 29.5 Receiving Yards",
    "game": "JAX @ DAL",
    "stat": "Receiving Yards",
-   "p": 0.5144,
+   "p": 0.5146,
+   "n_books": 7,
+   "injury": null,
+   "started": true
+  },
+  {
+   "pick": "Kaelon Black Higher 27.5 Rush Yards",
+   "game": "SF @ KC",
+   "stat": "Rush Yards",
+   "p": 0.5141,
    "n_books": 7,
    "injury": null,
    "started": true
@@ -4886,17 +4868,8 @@
    "pick": "Dak Prescott Higher 261.5 Pass Yards",
    "game": "JAX @ DAL",
    "stat": "Pass Yards",
-   "p": 0.5134,
+   "p": 0.5129,
    "n_books": 7,
-   "injury": null,
-   "started": true
-  },
-  {
-   "pick": "Trey McBride Lower 6.5 Receptions",
-   "game": "ARI @ NO",
-   "stat": "Receptions",
-   "p": 0.5132,
-   "n_books": 6,
    "injury": null,
    "started": true
   },
@@ -4937,6 +4910,15 @@
    "started": true
   },
   {
+   "pick": "Tyler Allgeier Higher 8.5 Receiving Yards",
+   "game": "ARI @ NO",
+   "stat": "Receiving Yards",
+   "p": 0.5117,
+   "n_books": 6,
+   "injury": null,
+   "started": true
+  },
+  {
    "pick": "Chris Bell Higher 30.5 Receiving Yards",
    "game": "LAC @ MIA",
    "stat": "Receiving Yards",
@@ -4946,12 +4928,12 @@
    "started": true
   },
   {
-   "pick": "Tyler Allgeier Lower 1.5 Receptions",
-   "game": "ARI @ NO",
-   "stat": "Receptions",
-   "p": 0.5112,
+   "pick": "Amon-Ra St. Brown Lower 74.5 Receiving Yards",
+   "game": "NYG @ DET",
+   "stat": "Receiving Yards",
+   "p": 0.5115,
    "n_books": 6,
-   "injury": null,
+   "injury": "Questionable",
    "started": true
   },
   {
@@ -4991,15 +4973,6 @@
    "started": true
   },
   {
-   "pick": "Brock Purdy Higher 255.5 Pass Yards",
-   "game": "SF @ KC",
-   "stat": "Pass Yards",
-   "p": 0.51,
-   "n_books": 7,
-   "injury": null,
-   "started": true
-  },
-  {
    "pick": "Adonai Mitchell Higher 29.5 Receiving Yards",
    "game": "NE @ NYJ",
    "stat": "Receiving Yards",
@@ -5018,21 +4991,21 @@
    "started": true
   },
   {
-   "pick": "CeeDee Lamb Lower 85.5 Receiving Yards",
-   "game": "JAX @ DAL",
-   "stat": "Receiving Yards",
-   "p": 0.5094,
-   "n_books": 7,
-   "injury": "Questionable",
-   "started": true
-  },
-  {
    "pick": "Jalen Nailor Higher 1.5 Receptions",
    "game": "TEN @ LV",
    "stat": "Receptions",
    "p": 0.5093,
    "n_books": 5,
    "injury": null,
+   "started": true
+  },
+  {
+   "pick": "CeeDee Lamb Lower 85.5 Receiving Yards",
+   "game": "JAX @ DAL",
+   "stat": "Receiving Yards",
+   "p": 0.5092,
+   "n_books": 7,
+   "injury": "Questionable",
    "started": true
   },
   {
@@ -5090,10 +5063,28 @@
    "started": true
   },
   {
+   "pick": "Brock Purdy Higher 255.5 Pass Yards",
+   "game": "SF @ KC",
+   "stat": "Pass Yards",
+   "p": 0.5068,
+   "n_books": 7,
+   "injury": null,
+   "started": true
+  },
+  {
    "pick": "Jakobi Meyers Higher 47.5 Receiving Yards",
    "game": "JAX @ DAL",
    "stat": "Receiving Yards",
    "p": 0.506,
+   "n_books": 7,
+   "injury": null,
+   "started": true
+  },
+  {
+   "pick": "Cam Skattebo Lower 49.5 Rush Yards",
+   "game": "NYG @ DET",
+   "stat": "Rush Yards",
+   "p": 0.5059,
    "n_books": 7,
    "injury": null,
    "started": true
@@ -5117,12 +5108,12 @@
    "started": true
   },
   {
-   "pick": "J.J. McCarthy Higher 12.5 Rush Yards",
-   "game": "NYG @ DET",
-   "stat": "Rush Yards",
-   "p": 0.5055,
+   "pick": "George Pickens Higher 72.5 Receiving Yards",
+   "game": "JAX @ DAL",
+   "stat": "Receiving Yards",
+   "p": 0.5054,
    "n_books": 7,
-   "injury": "Questionable",
+   "injury": null,
    "started": true
   },
   {
@@ -5135,38 +5126,11 @@
    "started": true
   },
   {
-   "pick": "George Pickens Higher 72.5 Receiving Yards",
-   "game": "JAX @ DAL",
-   "stat": "Receiving Yards",
-   "p": 0.5053,
-   "n_books": 7,
-   "injury": null,
-   "started": true
-  },
-  {
    "pick": "Trevor Lawrence Higher 11.5 Rush Yards",
    "game": "JAX @ DAL",
    "stat": "Rush Yards",
    "p": 0.5049,
    "n_books": 7,
-   "injury": null,
-   "started": true
-  },
-  {
-   "pick": "Cam Skattebo Lower 49.5 Rush Yards",
-   "game": "NYG @ DET",
-   "stat": "Rush Yards",
-   "p": 0.5046,
-   "n_books": 7,
-   "injury": null,
-   "started": true
-  },
-  {
-   "pick": "Tyler Allgeier Higher 8.5 Receiving Yards",
-   "game": "ARI @ NO",
-   "stat": "Receiving Yards",
-   "p": 0.5046,
-   "n_books": 6,
    "injury": null,
    "started": true
   },
@@ -5191,15 +5155,6 @@
   {
    "pick": "Hunter Henry Higher 32.5 Receiving Yards",
    "game": "NE @ NYJ",
-   "stat": "Receiving Yards",
-   "p": 0.5043,
-   "n_books": 7,
-   "injury": null,
-   "started": true
-  },
-  {
-   "pick": "Trey McBride Higher 61.5 Receiving Yards",
-   "game": "ARI @ NO",
    "stat": "Receiving Yards",
    "p": 0.5043,
    "n_books": 7,
@@ -5234,21 +5189,21 @@
    "started": true
   },
   {
-   "pick": "Daniel Jones Lower 201.5 Pass Yards",
-   "game": "TB @ ATL",
-   "stat": "Pass Yards",
-   "p": 0.5038,
-   "n_books": 6,
-   "injury": null,
-   "started": true
-  },
-  {
    "pick": "Tommy DeVito Higher 188.5 Pass Yards",
    "game": "NE @ NYJ",
    "stat": "Pass Yards",
    "p": 0.5038,
    "n_books": 7,
    "injury": "Questionable",
+   "started": true
+  },
+  {
+   "pick": "Trey McBride Higher 6.5 Receptions",
+   "game": "ARI @ NO",
+   "stat": "Receptions",
+   "p": 0.5037,
+   "n_books": 6,
+   "injury": null,
    "started": true
   },
   {
@@ -5292,15 +5247,6 @@
    "game": "SF @ KC",
    "stat": "Rush Yards",
    "p": 0.5028,
-   "n_books": 7,
-   "injury": null,
-   "started": true
-  },
-  {
-   "pick": "Patrick Mahomes Lower 242.5 Pass Yards",
-   "game": "SF @ KC",
-   "stat": "Pass Yards",
-   "p": 0.5027,
    "n_books": 7,
    "injury": null,
    "started": true
@@ -5351,12 +5297,30 @@
    "started": true
   },
   {
+   "pick": "Patrick Mahomes Lower 242.5 Pass Yards",
+   "game": "SF @ KC",
+   "stat": "Pass Yards",
+   "p": 0.5018,
+   "n_books": 7,
+   "injury": null,
+   "started": true
+  },
+  {
    "pick": "David Njoku Lower 22.5 Receiving Yards",
    "game": "LAC @ MIA",
    "stat": "Receiving Yards",
    "p": 0.5016,
    "n_books": 7,
    "injury": "Questionable",
+   "started": true
+  },
+  {
+   "pick": "Tyler Allgeier Lower 1.5 Receptions",
+   "game": "ARI @ NO",
+   "stat": "Receptions",
+   "p": 0.5013,
+   "n_books": 6,
+   "injury": null,
    "started": true
   },
   {
@@ -5418,7 +5382,7 @@
  "odds_pulled": "2026-12-27T07:49:37.628346+00:00",
  "props_pulled": "2026-12-27T07:49:37.628346+00:00",
  "credits_left": 153,
- "lines_priced": 232,
+ "lines_priced": 228,
  "high_prob": [
   {
    "market": "Moneyline",
@@ -21811,6 +21775,13 @@
   },
   {
    "team": "ATL",
+   "player": "Daniel Jones",
+   "pos": "QB",
+   "status": "Practice squad",
+   "source": "NFL roster"
+  },
+  {
+   "team": "ATL",
    "player": "Drake London",
    "pos": "WR",
    "status": "Out",
@@ -22056,6 +22027,13 @@
   },
   {
    "team": "NYG",
+   "player": "J.J. McCarthy",
+   "pos": "QB",
+   "status": "Doubtful",
+   "source": "ESPN"
+  },
+  {
+   "team": "NYG",
    "player": "Jaxson Dart",
    "pos": "QB",
    "status": "Injured Reserve",
@@ -22143,6 +22121,13 @@
    "player": "Jadarian Price",
    "pos": "RB",
    "status": "Injured Reserve",
+   "source": "NFL roster"
+  },
+  {
+   "team": "SEA",
+   "player": "Joe Mixon",
+   "pos": "RB",
+   "status": "Practice squad",
    "source": "NFL roster"
   },
   {
@@ -22247,29 +22232,29 @@
   {
    "game": "KC @ LAC",
    "kickoff": "2027-01-02 20:00",
-   "market_home_spread": 7.0,
+   "market_home_spread": 7.5,
    "model_home_spread": 5.1,
    "market_total": 43.5,
    "model_total": 44.0,
-   "home_win_p": 0.286
+   "home_win_p": 0.273
   },
   {
    "game": "WAS @ JAX",
    "kickoff": "2027-01-02 16:30",
-   "market_home_spread": -7.0,
+   "market_home_spread": -6.5,
    "model_home_spread": -8.5,
    "market_total": 45.5,
    "model_total": 45.5,
-   "home_win_p": 0.719
+   "home_win_p": 0.706
   },
   {
    "game": "BUF @ MIA",
    "kickoff": "2027-01-03 13:00",
-   "market_home_spread": 17.5,
+   "market_home_spread": 16.5,
    "model_home_spread": 8.8,
    "market_total": 43.5,
    "model_total": 47.1,
-   "home_win_p": 0.082
+   "home_win_p": 0.094
   },
   {
    "game": "DEN @ NE",
@@ -22285,7 +22270,7 @@
    "kickoff": "2027-01-03 16:25",
    "market_home_spread": -4.5,
    "model_home_spread": -0.5,
-   "market_total": 51.5,
+   "market_total": 49.5,
    "model_total": 48.3,
    "home_win_p": 0.637
   },
@@ -22337,20 +22322,20 @@
   {
    "game": "NYG @ DAL",
    "kickoff": "2027-01-03 13:00",
-   "market_home_spread": -3.0,
+   "market_home_spread": -3.5,
    "model_home_spread": -2.6,
    "market_total": 53.5,
    "model_total": 50.5,
-   "home_win_p": 0.596
+   "home_win_p": 0.611
   },
   {
    "game": "PHI @ SF",
    "kickoff": "2027-01-03 16:25",
-   "market_home_spread": -17.5,
+   "market_home_spread": -16.5,
    "model_home_spread": -8.4,
-   "market_total": 41.5,
+   "market_total": 40.5,
    "model_total": 46.8,
-   "home_win_p": 0.918
+   "home_win_p": 0.906
   },
   {
    "game": "PIT @ TEN",
@@ -22375,7 +22360,7 @@
    "kickoff": "2027-01-04 20:15",
    "market_home_spread": -3.5,
    "model_home_spread": -1.6,
-   "market_total": 42.5,
+   "market_total": 41.5,
    "model_total": 45.0,
    "home_win_p": 0.61
   }
@@ -22387,12 +22372,12 @@
     "team": "DAL",
     "opp": "NYG",
     "pos": "QB",
-    "proj": 276.9,
+    "proj": 276.6,
     "matchup": 0.98,
     "injury": null,
     "boost": 1.0,
-    "lo": 201.6,
-    "hi": 330.0
+    "lo": 201.3,
+    "hi": 329.6
    },
    {
     "player": "Joe Burrow",
@@ -22411,12 +22396,12 @@
     "team": "SF",
     "opp": "PHI",
     "pos": "QB",
-    "proj": 268.5,
+    "proj": 266.6,
     "matchup": 0.96,
     "injury": null,
     "boost": 1.0,
-    "lo": 195.5,
-    "hi": 319.9
+    "lo": 194.0,
+    "hi": 317.6
    },
    {
     "player": "Caleb Williams",
@@ -22435,12 +22420,12 @@
     "team": "BUF",
     "opp": "MIA",
     "pos": "QB",
-    "proj": 256.9,
+    "proj": 258.2,
     "matchup": 1.0,
     "injury": null,
     "boost": 1.0,
-    "lo": 187.0,
-    "hi": 306.1
+    "lo": 187.9,
+    "hi": 307.6
    },
    {
     "player": "Jacoby Brissett",
@@ -22459,36 +22444,36 @@
     "team": "GB",
     "opp": "HOU",
     "pos": "QB",
-    "proj": 251.2,
+    "proj": 248.3,
     "matchup": 0.89,
     "injury": null,
     "boost": 1.0,
-    "lo": 182.9,
-    "hi": 299.3
+    "lo": 180.7,
+    "hi": 295.8
    },
    {
     "player": "Jared Goff",
     "team": "DET",
     "opp": "CHI",
     "pos": "QB",
-    "proj": 246.9,
+    "proj": 247.3,
     "matchup": 1.1,
     "injury": null,
     "boost": 1.0,
-    "lo": 179.7,
-    "hi": 294.2
+    "lo": 180.0,
+    "hi": 294.7
    },
    {
     "player": "Patrick Mahomes",
     "team": "KC",
     "opp": "LAC",
     "pos": "QB",
-    "proj": 246.6,
+    "proj": 247.1,
     "matchup": 1.03,
     "injury": null,
     "boost": 1.0,
-    "lo": 179.5,
-    "hi": 293.9
+    "lo": 179.9,
+    "hi": 294.4
    },
    {
     "player": "Aaron Rodgers",
@@ -22524,7 +22509,7 @@
     "injury": null,
     "boost": 1.0,
     "lo": 168.6,
-    "hi": 276.0
+    "hi": 275.9
    },
    {
     "player": "Bo Nix",
@@ -22555,12 +22540,12 @@
     "team": "JAX",
     "opp": "WAS",
     "pos": "QB",
-    "proj": 220.9,
+    "proj": 220.6,
     "matchup": 1.11,
     "injury": null,
     "boost": 1.0,
-    "lo": 160.8,
-    "hi": 263.2
+    "lo": 160.6,
+    "hi": 262.9
    }
   ],
   "passing_tds": [
@@ -22579,7 +22564,7 @@
     "team": "SF",
     "opp": "PHI",
     "pos": "QB",
-    "proj": 2.41,
+    "proj": 2.45,
     "matchup": 0.96,
     "injury": null,
     "boost": 1.0
@@ -22591,16 +22576,6 @@
     "pos": "QB",
     "proj": 2.15,
     "matchup": 0.98,
-    "injury": null,
-    "boost": 1.0
-   },
-   {
-    "player": "Jordan Love",
-    "team": "GB",
-    "opp": "HOU",
-    "pos": "QB",
-    "proj": 2.06,
-    "matchup": 0.89,
     "injury": null,
     "boost": 1.0
    },
@@ -22619,8 +22594,18 @@
     "team": "KC",
     "opp": "LAC",
     "pos": "QB",
-    "proj": 1.93,
+    "proj": 1.95,
     "matchup": 1.03,
+    "injury": null,
+    "boost": 1.0
+   },
+   {
+    "player": "Jordan Love",
+    "team": "GB",
+    "opp": "HOU",
+    "pos": "QB",
+    "proj": 1.92,
+    "matchup": 0.89,
     "injury": null,
     "boost": 1.0
    },
@@ -22639,7 +22624,7 @@
     "team": "CHI",
     "opp": "DET",
     "pos": "QB",
-    "proj": 1.68,
+    "proj": 1.69,
     "matchup": 1.07,
     "injury": null,
     "boost": 1.0
@@ -22669,7 +22654,7 @@
     "team": "HOU",
     "opp": "GB",
     "pos": "QB",
-    "proj": 1.31,
+    "proj": 1.29,
     "matchup": 0.86,
     "injury": null,
     "boost": 1.0
@@ -22695,22 +22680,22 @@
     "boost": 1.0
    },
    {
-    "player": "Jared Goff",
-    "team": "DET",
-    "opp": "CHI",
-    "pos": "QB",
-    "proj": 1.21,
-    "matchup": 1.1,
-    "injury": null,
-    "boost": 1.0
-   },
-   {
     "player": "Aaron Rodgers",
     "team": "PIT",
     "opp": "TEN",
     "pos": "QB",
     "proj": 1.21,
     "matchup": 1.14,
+    "injury": null,
+    "boost": 1.0
+   },
+   {
+    "player": "Jared Goff",
+    "team": "DET",
+    "opp": "CHI",
+    "pos": "QB",
+    "proj": 1.16,
+    "matchup": 1.1,
     "injury": null,
     "boost": 1.0
    }
@@ -22733,24 +22718,24 @@
     "team": "SEA",
     "opp": "CAR",
     "pos": "RB",
-    "proj": 99.1,
+    "proj": 100.3,
     "matchup": 1.04,
     "injury": null,
-    "boost": 1.58,
-    "lo": 59.4,
-    "hi": 151.0
+    "boost": 1.6,
+    "lo": 60.2,
+    "hi": 152.8
    },
    {
     "player": "Javonte Williams",
     "team": "DAL",
     "opp": "NYG",
     "pos": "RB",
-    "proj": 80.7,
+    "proj": 80.8,
     "matchup": 1.09,
     "injury": null,
     "boost": 1.3,
-    "lo": 48.4,
-    "hi": 122.9
+    "lo": 48.5,
+    "hi": 123.2
    },
    {
     "player": "D'Andre Swift",
@@ -22903,12 +22888,12 @@
     "team": "SEA",
     "opp": "CAR",
     "pos": "WR",
-    "proj": 95.0,
+    "proj": 102.5,
     "matchup": 1.13,
     "injury": null,
-    "boost": 1.15,
-    "lo": 51.5,
-    "hi": 157.9
+    "boost": 1.24,
+    "lo": 55.6,
+    "hi": 170.3
    },
    {
     "player": "Ja'Marr Chase",
@@ -22927,12 +22912,12 @@
     "team": "GB",
     "opp": "HOU",
     "pos": "WR",
-    "proj": 81.9,
+    "proj": 81.2,
     "matchup": 0.92,
     "injury": null,
     "boost": 1.26,
-    "lo": 44.4,
-    "hi": 136.1
+    "lo": 44.0,
+    "hi": 134.9
    },
    {
     "player": "Brock Bowers",
@@ -22975,12 +22960,12 @@
     "team": "DAL",
     "opp": "NYG",
     "pos": "WR",
-    "proj": 75.1,
+    "proj": 75.2,
     "matchup": 1.01,
     "injury": "Questionable",
     "boost": 1.1,
     "lo": 40.8,
-    "hi": 124.8
+    "hi": 125.0
    },
    {
     "player": "Justin Jefferson",
@@ -22999,12 +22984,12 @@
     "team": "DAL",
     "opp": "NYG",
     "pos": "WR",
-    "proj": 72.2,
+    "proj": 72.3,
     "matchup": 1.01,
     "injury": null,
     "boost": 1.1,
     "lo": 39.2,
-    "hi": 120.0
+    "hi": 120.1
    },
    {
     "player": "Tetairoa McMillan",
@@ -23023,12 +23008,12 @@
     "team": "DET",
     "opp": "CHI",
     "pos": "WR",
-    "proj": 67.0,
+    "proj": 68.3,
     "matchup": 1.23,
     "injury": "Questionable",
     "boost": 1.0,
-    "lo": 36.3,
-    "hi": 111.3
+    "lo": 37.1,
+    "hi": 113.5
    },
    {
     "player": "Malik Nabers",
@@ -23055,28 +23040,28 @@
     "hi": 108.7
    },
    {
-    "player": "Chris Olave",
-    "team": "NO",
-    "opp": "ATL",
-    "pos": "WR",
-    "proj": 63.7,
-    "matchup": 1.04,
-    "injury": null,
-    "boost": 0.96,
-    "lo": 34.6,
-    "hi": 105.9
-   },
-   {
     "player": "Harrison Wallace III",
     "team": "ARI",
     "opp": "LV",
     "pos": "WR",
-    "proj": 62.0,
+    "proj": 65.4,
     "matchup": 1.14,
     "injury": null,
-    "boost": 1.19,
-    "lo": 33.6,
-    "hi": 103.0
+    "boost": 1.25,
+    "lo": 35.5,
+    "hi": 108.6
+   },
+   {
+    "player": "Trey McBride",
+    "team": "ARI",
+    "opp": "LV",
+    "pos": "TE",
+    "proj": 65.1,
+    "matchup": 0.92,
+    "injury": null,
+    "boost": 1.25,
+    "lo": 37.9,
+    "hi": 103.3
    }
   ],
   "receptions": [
@@ -23085,10 +23070,10 @@
     "team": "SEA",
     "opp": "CAR",
     "pos": "WR",
-    "proj": 7.8,
+    "proj": 8.4,
     "matchup": 1.18,
     "injury": null,
-    "boost": 1.15
+    "boost": 1.24
    },
    {
     "player": "Ja'Marr Chase",
@@ -23101,6 +23086,16 @@
     "boost": 1.09
    },
    {
+    "player": "Trey McBride",
+    "team": "ARI",
+    "opp": "LV",
+    "pos": "TE",
+    "proj": 7.2,
+    "matchup": 1.01,
+    "injury": null,
+    "boost": 1.25
+   },
+   {
     "player": "Brock Bowers",
     "team": "LV",
     "opp": "ARI",
@@ -23111,14 +23106,14 @@
     "boost": 1.13
    },
    {
-    "player": "Trey McBride",
+    "player": "Harrison Wallace III",
     "team": "ARI",
     "opp": "LV",
-    "pos": "TE",
-    "proj": 6.8,
-    "matchup": 1.01,
+    "pos": "WR",
+    "proj": 6.6,
+    "matchup": 1.03,
     "injury": null,
-    "boost": 1.19
+    "boost": 1.25
    },
    {
     "player": "CeeDee Lamb",
@@ -23151,16 +23146,6 @@
     "boost": 1.19
    },
    {
-    "player": "Harrison Wallace III",
-    "team": "ARI",
-    "opp": "LV",
-    "pos": "WR",
-    "proj": 6.2,
-    "matchup": 1.03,
-    "injury": null,
-    "boost": 1.19
-   },
-   {
     "player": "George Pickens",
     "team": "DAL",
     "opp": "NYG",
@@ -23169,16 +23154,6 @@
     "matchup": 0.93,
     "injury": null,
     "boost": 1.1
-   },
-   {
-    "player": "Amon-Ra St. Brown",
-    "team": "DET",
-    "opp": "CHI",
-    "pos": "WR",
-    "proj": 6.0,
-    "matchup": 1.05,
-    "injury": "Questionable",
-    "boost": 1.0
    },
    {
     "player": "Tetairoa McMillan",
@@ -23201,11 +23176,21 @@
     "boost": 1.32
    },
    {
+    "player": "Amon-Ra St. Brown",
+    "team": "DET",
+    "opp": "CHI",
+    "pos": "WR",
+    "proj": 5.9,
+    "matchup": 1.05,
+    "injury": "Questionable",
+    "boost": 1.0
+   },
+   {
     "player": "Antonio Williams",
     "team": "WAS",
     "opp": "JAX",
     "pos": "WR",
-    "proj": 5.9,
+    "proj": 5.8,
     "matchup": 1.17,
     "injury": null,
     "boost": 1.31
@@ -23237,44 +23222,44 @@
     "team": "DET",
     "opp": "CHI",
     "pos": "RB",
-    "proj": 1.13,
+    "proj": 1.12,
     "matchup": 0.84,
     "injury": "Questionable",
     "boost": 1.0,
-    "p_td": 0.677
+    "p_td": 0.675
    },
    {
     "player": "Christian McCaffrey",
     "team": "SF",
     "opp": "PHI",
     "pos": "RB",
-    "proj": 1.0,
+    "proj": 0.94,
     "matchup": 0.8,
     "injury": null,
     "boost": 1.0,
-    "p_td": 0.731
+    "p_td": 0.712
    },
    {
     "player": "James Cook",
     "team": "BUF",
     "opp": "MIA",
     "pos": "RB",
-    "proj": 0.99,
+    "proj": 0.94,
     "matchup": 1.29,
     "injury": null,
     "boost": 1.0,
-    "p_td": 0.648
+    "p_td": 0.631
    },
    {
     "player": "D'Andre Swift",
     "team": "CHI",
     "opp": "DET",
     "pos": "RB",
-    "proj": 0.95,
+    "proj": 0.92,
     "matchup": 0.83,
     "injury": null,
     "boost": 1.0,
-    "p_td": 0.735
+    "p_td": 0.726
    },
    {
     "player": "Javonte Williams",
@@ -23285,7 +23270,7 @@
     "matchup": 1.24,
     "injury": null,
     "boost": 1.0,
-    "p_td": 0.719
+    "p_td": 0.721
    },
    {
     "player": "Kenneth Walker III",
@@ -23318,18 +23303,7 @@
     "matchup": 0.96,
     "injury": null,
     "boost": 1.0,
-    "p_td": 0.601
-   },
-   {
-    "player": "DJ Moore",
-    "team": "BUF",
-    "opp": "MIA",
-    "pos": "WR",
-    "proj": 0.76,
-    "matchup": 1.12,
-    "injury": "Questionable",
-    "boost": 1.0,
-    "p_td": 0.552
+    "p_td": 0.629
    },
    {
     "player": "Blake Corum",
@@ -23352,6 +23326,17 @@
     "injury": null,
     "boost": 1.0,
     "p_td": 0.525
+   },
+   {
+    "player": "DJ Moore",
+    "team": "BUF",
+    "opp": "MIA",
+    "pos": "WR",
+    "proj": 0.72,
+    "matchup": 1.12,
+    "injury": "Questionable",
+    "boost": 1.0,
+    "p_td": 0.533
    },
    {
     "player": "Josh Jacobs",
