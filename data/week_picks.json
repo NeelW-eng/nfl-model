@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 17,
- "generated": "2026-12-31T13:41+00:00",
+ "generated": "2026-12-31T20:16+00:00",
  "has_odds": true,
  "top10": [
   {
@@ -1487,7 +1487,7 @@
       {
        "k": "script",
        "ok": false,
-       "txt": "BAL implied team total 20.0"
+       "txt": "BAL implied team total 20.5"
       },
       {
        "k": "injury",
@@ -1551,7 +1551,7 @@
       {
        "k": "script",
        "ok": false,
-       "txt": "BAL implied team total 20.0"
+       "txt": "BAL implied team total 20.5"
       },
       {
        "k": "injury",
@@ -1615,7 +1615,7 @@
       {
        "k": "script",
        "ok": true,
-       "txt": "CIN favored by 11.5"
+       "txt": "CIN favored by 10.5"
       }
      ],
      "support": 3,
@@ -1674,7 +1674,7 @@
       {
        "k": "script",
        "ok": true,
-       "txt": "CIN implied team total 31.5"
+       "txt": "CIN implied team total 31.0"
       },
       {
        "k": "ngs",
@@ -20500,7 +20500,7 @@
    "team": "PIT",
    "player": "Brandon Johnson",
    "pos": "WR",
-   "status": "Practice squad",
+   "status": "Released",
    "source": "NFL roster"
   },
   {
@@ -20572,6 +20572,13 @@
    "pos": "WR",
    "status": "Injured Reserve",
    "source": "NFL roster"
+  },
+  {
+   "team": "WAS",
+   "player": "Treylon Burks",
+   "pos": "WR",
+   "status": "Out",
+   "source": "ESPN"
   }
  ],
  "injury_sources": [
@@ -20582,18 +20589,18 @@
   {
    "game": "BAL @ CIN",
    "kickoff": "2026-12-31 20:15",
-   "market_home_spread": -11.5,
+   "market_home_spread": -10.5,
    "model_home_spread": -4.2,
    "market_total": 51.5,
    "model_total": 49.4,
-   "home_win_p": 0.818
+   "home_win_p": 0.797
   },
   {
    "game": "KC @ LAC",
    "kickoff": "2027-01-02 20:00",
    "market_home_spread": 7.5,
    "model_home_spread": 5.0,
-   "market_total": 43.5,
+   "market_total": 44.5,
    "model_total": 44.0,
    "home_win_p": 0.273
   },
@@ -20609,11 +20616,11 @@
   {
    "game": "BUF @ MIA",
    "kickoff": "2027-01-03 13:00",
-   "market_home_spread": 15.5,
+   "market_home_spread": 16.5,
    "model_home_spread": 8.8,
    "market_total": 43.5,
    "model_total": 47.1,
-   "home_win_p": 0.108
+   "home_win_p": 0.094
   },
   {
    "game": "DEN @ NE",
@@ -20629,18 +20636,18 @@
    "kickoff": "2027-01-03 16:25",
    "market_home_spread": -5.5,
    "model_home_spread": -0.5,
-   "market_total": 50.5,
+   "market_total": 49.5,
    "model_total": 48.3,
    "home_win_p": 0.666
   },
   {
    "game": "IND @ CLE",
    "kickoff": "2027-01-03 13:00",
-   "market_home_spread": -6.0,
+   "market_home_spread": -6.5,
    "model_home_spread": -2.9,
    "market_total": 41.5,
    "model_total": 43.0,
-   "home_win_p": 0.683
+   "home_win_p": 0.697
   },
   {
    "game": "LA @ TB",
@@ -20654,20 +20661,20 @@
   {
    "game": "LV @ ARI",
    "kickoff": "2027-01-03 16:05",
-   "market_home_spread": 6.0,
+   "market_home_spread": 5.5,
    "model_home_spread": 0.6,
    "market_total": 46.5,
    "model_total": 47.6,
-   "home_win_p": 0.32
+   "home_win_p": 0.334
   },
   {
    "game": "MIN @ NYJ",
    "kickoff": "2027-01-03 13:00",
-   "market_home_spread": 4.5,
+   "market_home_spread": 3.5,
    "model_home_spread": 1.2,
    "market_total": 38.5,
    "model_total": 41.8,
-   "home_win_p": 0.362
+   "home_win_p": 0.391
   },
   {
    "game": "NO @ ATL",
@@ -20681,11 +20688,11 @@
   {
    "game": "NYG @ DAL",
    "kickoff": "2027-01-03 13:00",
-   "market_home_spread": -2.5,
+   "market_home_spread": -3.0,
    "model_home_spread": -2.5,
    "market_total": 53.5,
    "model_total": 50.5,
-   "home_win_p": 0.581
+   "home_win_p": 0.596
   },
   {
    "game": "PHI @ SF",
@@ -20719,7 +20726,7 @@
    "kickoff": "2027-01-04 20:15",
    "market_home_spread": -3.5,
    "model_home_spread": -1.6,
-   "market_total": 41.5,
+   "market_total": 40.5,
    "model_total": 45.0,
    "home_win_p": 0.61
   }
@@ -20791,24 +20798,12 @@
     "team": "KC",
     "opp": "LAC",
     "pos": "QB",
-    "proj": 250.4,
+    "proj": 254.8,
     "matchup": 1.03,
     "injury": null,
     "boost": 1.0,
-    "lo": 182.3,
-    "hi": 298.4
-   },
-   {
-    "player": "Jordan Love",
-    "team": "GB",
-    "opp": "HOU",
-    "pos": "QB",
-    "proj": 250.2,
-    "matchup": 0.89,
-    "injury": null,
-    "boost": 1.0,
-    "lo": 182.1,
-    "hi": 298.1
+    "lo": 185.5,
+    "hi": 303.6
    },
    {
     "player": "Jared Goff",
@@ -20821,6 +20816,18 @@
     "boost": 1.0,
     "lo": 182.1,
     "hi": 298.0
+   },
+   {
+    "player": "Jordan Love",
+    "team": "GB",
+    "opp": "HOU",
+    "pos": "QB",
+    "proj": 248.6,
+    "matchup": 0.89,
+    "injury": null,
+    "boost": 1.0,
+    "lo": 180.9,
+    "hi": 296.2
    },
    {
     "player": "Jacoby Brissett",
@@ -20859,18 +20866,6 @@
     "hi": 282.2
    },
    {
-    "player": "C.J. Stroud",
-    "team": "HOU",
-    "opp": "GB",
-    "pos": "QB",
-    "proj": 232.3,
-    "matchup": 0.86,
-    "injury": null,
-    "boost": 1.0,
-    "lo": 169.1,
-    "hi": 276.8
-   },
-   {
     "player": "Bo Nix",
     "team": "DEN",
     "opp": "NE",
@@ -20905,6 +20900,18 @@
     "boost": 1.0,
     "lo": 161.1,
     "hi": 263.7
+   },
+   {
+    "player": "C.J. Stroud",
+    "team": "HOU",
+    "opp": "GB",
+    "pos": "QB",
+    "proj": 219.7,
+    "matchup": 0.86,
+    "injury": null,
+    "boost": 1.0,
+    "lo": 160.0,
+    "hi": 261.8
    }
   ],
   "passing_tds": [
@@ -20933,7 +20940,7 @@
     "team": "DAL",
     "opp": "NYG",
     "pos": "QB",
-    "proj": 2.03,
+    "proj": 2.07,
     "matchup": 0.98,
     "injury": null,
     "boost": 1.0
@@ -20963,7 +20970,7 @@
     "team": "KC",
     "opp": "LAC",
     "pos": "QB",
-    "proj": 1.91,
+    "proj": 1.93,
     "matchup": 1.03,
     "injury": null,
     "boost": 1.0
@@ -20973,7 +20980,7 @@
     "team": "GB",
     "opp": "HOU",
     "pos": "QB",
-    "proj": 1.65,
+    "proj": 1.63,
     "matchup": 0.89,
     "injury": null,
     "boost": 1.0
@@ -21009,16 +21016,6 @@
     "boost": 1.0
    },
    {
-    "player": "C.J. Stroud",
-    "team": "HOU",
-    "opp": "GB",
-    "pos": "QB",
-    "proj": 1.37,
-    "matchup": 0.86,
-    "injury": null,
-    "boost": 1.0
-   },
-   {
     "player": "Sam Darnold",
     "team": "SEA",
     "opp": "CAR",
@@ -21035,6 +21032,16 @@
     "pos": "QB",
     "proj": 1.31,
     "matchup": 1.06,
+    "injury": null,
+    "boost": 1.0
+   },
+   {
+    "player": "C.J. Stroud",
+    "team": "HOU",
+    "opp": "GB",
+    "pos": "QB",
+    "proj": 1.3,
+    "matchup": 0.86,
     "injury": null,
     "boost": 1.0
    },
@@ -21125,12 +21132,12 @@
     "team": "KC",
     "opp": "LAC",
     "pos": "RB",
-    "proj": 75.2,
+    "proj": 75.6,
     "matchup": 1.05,
     "injury": null,
     "boost": 1.0,
-    "lo": 45.1,
-    "hi": 114.5
+    "lo": 45.3,
+    "hi": 115.1
    },
    {
     "player": "James Cook",
@@ -21199,7 +21206,7 @@
     "pos": "RB",
     "proj": 68.8,
     "matchup": 1.17,
-    "injury": null,
+    "injury": "Questionable",
     "boost": 1.6,
     "lo": 41.2,
     "hi": 104.8
@@ -21271,12 +21278,12 @@
     "team": "GB",
     "opp": "HOU",
     "pos": "WR",
-    "proj": 83.5,
+    "proj": 82.7,
     "matchup": 0.92,
     "injury": null,
     "boost": 1.26,
-    "lo": 45.3,
-    "hi": 138.8
+    "lo": 44.9,
+    "hi": 137.4
    },
    {
     "player": "Justin Jefferson",
@@ -21319,12 +21326,12 @@
     "team": "GB",
     "opp": "HOU",
     "pos": "WR",
-    "proj": 75.7,
+    "proj": 74.9,
     "matchup": 0.92,
     "injury": null,
     "boost": 1.26,
-    "lo": 41.1,
-    "hi": 125.8
+    "lo": 40.6,
+    "hi": 124.4
    },
    {
     "player": "George Pickens",
@@ -21429,7 +21436,7 @@
     "team": "CIN",
     "opp": "BAL",
     "pos": "WR",
-    "proj": 8.3,
+    "proj": 8.2,
     "matchup": 1.11,
     "injury": null,
     "boost": 1.13
@@ -21489,7 +21496,7 @@
     "team": "DAL",
     "opp": "NYG",
     "pos": "WR",
-    "proj": 6.7,
+    "proj": 6.6,
     "matchup": 0.93,
     "injury": "Questionable",
     "boost": 1.1
@@ -21555,24 +21562,24 @@
     "boost": 1.5
    },
    {
-    "player": "Christian Watson",
-    "team": "GB",
-    "opp": "HOU",
+    "player": "Antonio Williams",
+    "team": "WAS",
+    "opp": "JAX",
     "pos": "WR",
     "proj": 5.6,
-    "matchup": 0.82,
+    "matchup": 1.17,
     "injury": null,
-    "boost": 1.26
+    "boost": 1.31
    },
    {
-    "player": "Tee Higgins",
-    "team": "CIN",
-    "opp": "BAL",
-    "pos": "WR",
+    "player": "Travis Kelce",
+    "team": "KC",
+    "opp": "LAC",
+    "pos": "TE",
     "proj": 5.6,
-    "matchup": 1.11,
+    "matchup": 0.96,
     "injury": null,
-    "boost": 1.13
+    "boost": 1.14
    }
   ],
   "anytime_td": [
@@ -21581,11 +21588,11 @@
     "team": "DET",
     "opp": "CHI",
     "pos": "RB",
-    "proj": 1.09,
+    "proj": 1.04,
     "matchup": 0.84,
     "injury": null,
     "boost": 1.0,
-    "p_td": 0.678
+    "p_td": 0.659
    },
    {
     "player": "Christian McCaffrey",
@@ -21603,22 +21610,33 @@
     "team": "DAL",
     "opp": "NYG",
     "pos": "RB",
-    "proj": 0.93,
+    "proj": 0.92,
     "matchup": 1.24,
     "injury": null,
     "boost": 1.0,
-    "p_td": 0.727
+    "p_td": 0.725
    },
    {
     "player": "Kenneth Walker III",
     "team": "KC",
     "opp": "LAC",
     "pos": "RB",
-    "proj": 0.9,
+    "proj": 0.91,
     "matchup": 1.35,
     "injury": null,
     "boost": 1.0,
-    "p_td": 0.641
+    "p_td": 0.644
+   },
+   {
+    "player": "James Cook",
+    "team": "BUF",
+    "opp": "MIA",
+    "pos": "RB",
+    "proj": 0.9,
+    "matchup": 1.29,
+    "injury": null,
+    "boost": 1.0,
+    "p_td": 0.614
    },
    {
     "player": "D'Andre Swift",
@@ -21630,17 +21648,6 @@
     "injury": null,
     "boost": 1.0,
     "p_td": 0.713
-   },
-   {
-    "player": "James Cook",
-    "team": "BUF",
-    "opp": "MIA",
-    "pos": "RB",
-    "proj": 0.88,
-    "matchup": 1.29,
-    "injury": null,
-    "boost": 1.0,
-    "p_td": 0.607
    },
    {
     "player": "Bhayshul Tuten",
@@ -21676,6 +21683,17 @@
     "p_td": 0.597
    },
    {
+    "player": "DJ Moore",
+    "team": "BUF",
+    "opp": "MIA",
+    "pos": "WR",
+    "proj": 0.73,
+    "matchup": 1.12,
+    "injury": "Questionable",
+    "boost": 1.0,
+    "p_td": 0.536
+   },
+   {
     "player": "Ja'Marr Chase",
     "team": "CIN",
     "opp": "BAL",
@@ -21698,6 +21716,17 @@
     "p_td": 0.535
    },
    {
+    "player": "CeeDee Lamb",
+    "team": "DAL",
+    "opp": "NYG",
+    "pos": "WR",
+    "proj": 0.7,
+    "matchup": 1.12,
+    "injury": "Questionable",
+    "boost": 1.0,
+    "p_td": 0.536
+   },
+   {
     "player": "Blake Corum",
     "team": "LA",
     "opp": "TB",
@@ -21709,37 +21738,15 @@
     "p_td": 0.623
    },
    {
-    "player": "DJ Moore",
-    "team": "BUF",
-    "opp": "MIA",
-    "pos": "WR",
-    "proj": 0.68,
-    "matchup": 1.12,
-    "injury": "Questionable",
-    "boost": 1.0,
-    "p_td": 0.514
-   },
-   {
-    "player": "CeeDee Lamb",
-    "team": "DAL",
-    "opp": "NYG",
-    "pos": "WR",
-    "proj": 0.65,
-    "matchup": 1.12,
-    "injury": "Questionable",
-    "boost": 1.0,
-    "p_td": 0.511
-   },
-   {
     "player": "Josh Allen",
     "team": "BUF",
     "opp": "MIA",
     "pos": "QB",
-    "proj": 0.65,
+    "proj": 0.66,
     "matchup": 1.43,
     "injury": null,
     "boost": 1.0,
-    "p_td": 0.495
+    "p_td": 0.499
    }
   ]
  }
